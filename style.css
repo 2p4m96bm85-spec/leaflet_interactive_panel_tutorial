@@ -1,0 +1,27 @@
+#map {
+  width: 100%;
+  height: 400px;
+}
+.map-layout {
+  display: grid; /*creates a grid */
+  grid-template-columns: 2fr 1fr;  /*Makes sure that the Map gets two parts of the space and the information panel one*/
+gap: 1rem;  /*Creates a gap*/
+background-color: #6ba9d8;
+padding: 1rem;
+border-radius: 0.75rem;
+}
+.info-panel {
+  background-color: #f3f7fa;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+#selected-location {
+  position: relative;
+}
+
+.close-button {
+  position: absolute;
+  top: 0;
+  right: 0;
+}

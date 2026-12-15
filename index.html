@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Information Panel in Leaflet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"> <!--Link to Leaflet-->
+</head>
+
+<body>
+    <h1>Interactive Information Panel in Leaflet</h1> <!--creates the heading -->
+    <div class="map-layout"> <!--creates a container that contains the map and the information panel-->
+        <div id="map"></div> <!--creates a container where the leaflet map will be displayed-->
+        <aside class="info-panel" id="user-information"> <!--Creates a container for additional information about the location-->
+            <div id="intro-user"> <!--displays the initial information and instructions before a marker is clicked -->
+                <h2>Location Information</h2>
+                <p>Click on a marker to learn more.</p>
+            </div>
+            <div id="selected-location" aria-live="polite" aria-atomic="true"></div> <!--creates a container where the information after the click will be displayed, aria attributes help screen readers announce updated content-->
+        </aside>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="map.js"></script>
+</body>
+
+</html>
